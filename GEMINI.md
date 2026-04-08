@@ -4,7 +4,7 @@
 
 1.  **Integracja z API:**
     *   **Bybit (V5):** Obsługa kontraktów Futures (kategoria `linear`). Pobieranie 400 świec OHLCV.
-    *   **Polygon:** Obsługa akcji US. Zaimplementowano mechanizm obsługi limitów zapytań (*rate limiting*).
+    *   **Polygon:** Obsługa akcji US (Timeframes: 1H, 4H, 1D, 1W). Zaimplementowano mechanizm obsługi limitów zapytań (*rate limiting*).
 
 2.  **Algorytmika:**
     *   **ZigZag:** Autorska implementacja (3%) do identyfikacji kluczowych szczytów i dołków.
