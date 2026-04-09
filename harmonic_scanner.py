@@ -170,7 +170,7 @@ def process_task(task):
                         is_exhausted = True
                 
                 if not is_exhausted and not is_invalid:
-                    msg = f"[{market_type.upper()}] {symbol} {tf_label}: {res['type']} {res['pattern']}"
+                    msg = f"{symbol} {tf_label}: {res['type']} {res['pattern']}"
                     print(msg)
                     return msg
     return None
